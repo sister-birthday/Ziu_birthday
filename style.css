@@ -1,0 +1,70 @@
+body{
+  margin:0;
+  background:white;
+  overflow:hidden;
+  font-family:cursive;
+}
+
+/* First gift */
+#giftBox{
+  width:220px;
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  cursor:pointer;
+  transition:1s;
+}
+
+/* Falling animation */
+.fall{
+  top:110%;
+}
+
+/* Tree video */
+#treeVideo{
+  display:none;
+  position:absolute;
+  bottom:0;
+  left:0;
+  width:100%;
+  height:50%;
+  object-fit:cover;
+}
+
+/* Final gift */
+#finalGift{
+  display:none;
+  width:240px;
+  position:absolute;
+  left:50%;
+  bottom:25%;
+  transform:translateX(-50%);
+  cursor:pointer;
+  transition:1s;
+}
+
+/* Sister photo */
+#sisterPic{
+  display:none;
+  width:160px;
+  position:absolute;
+  top:20px;
+  right:20px;
+  border-radius:12px;
+}
+
+/* Wishes */
+#wishes{
+  position:absolute;
+  top:20px;
+  left:20px;
+  width:50%;
+}
+
+.line{
+  display:none;
+  font-size:24px;
+  margin-bottom:10px;
+  color:#b30059;
+}
